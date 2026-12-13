@@ -2,7 +2,7 @@
 
 A Next.js portal for browsing seeded UAE tender and RFQ records, Indian recruitment contacts, and technical-worker leads in one dark-themed UI.
 
-[![License](https://img.shields.io/badge/license-to%20be%20added-lightgrey)](#license)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-14-black)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6)](https://www.typescriptlang.org/)
 
@@ -146,6 +146,7 @@ The workers tab in the UI calls the same live-crawl path. The India/Kerala scrap
 
 ```
 .
+├── LICENSE                          # MIT License
 ├── scripts/live_crawler.py          # Optional Playwright crawler
 ├── src/app/layout.tsx               # Root layout and metadata
 ├── src/app/page.tsx                 # Tab shell
@@ -170,7 +171,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Please follow the [Code of Conduct](CODE
 
 ## License
 
-License: to be added
+AqionProcure is released under the [MIT License](LICENSE). It is maintained by [AqionLabs](https://aqionlabs.ai).
+
+Bundled third-party assets keep their own licenses (for example CC BY music credits and fonts). npm dependencies keep the licenses recorded in `package-lock.json`.
 
 ## Credits
 

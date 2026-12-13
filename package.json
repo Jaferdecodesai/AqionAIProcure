@@ -2,6 +2,7 @@
   "name": "procurement-manpower-portal",
   "version": "1.0.0",
   "private": true,
+  "license": "MIT",
   "description": "Next.js portal for browsing seeded UAE tender and RFQ records, Indian recruitment contacts, and technical-worker leads, with search, export, and an optional Playwright crawler.",
   "author": "Mohammed Jafer <jaferm@aqionlabs.com> (https://aqionlabs.ai)",
   "homepage": "https://github.com/Jaferdecodesai/AqionAIProcure",
