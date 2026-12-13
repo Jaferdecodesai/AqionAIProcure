@@ -36,7 +36,7 @@ export const TenderModal: React.FC<TenderModalProps> = ({
 
   const cleanWhatsapp = tender.whatsapp.replace(/[^0-9]/g, '');
   const proposalMsg = encodeURIComponent(
-    `Hello ${tender.contactPerson} (${tender.clientEntity}), we are contacting you from aqionprocure regarding ${tender.tenderRefNo}: "${tender.title}" in ${tender.siteLocation}. We would like to submit our formal commercial proposal and technical compliance submittal.`
+    `Hello ${tender.contactPerson} (${tender.clientEntity}), we are contacting you from Aqion Procure AI regarding ${tender.tenderRefNo}: "${tender.title}" in ${tender.siteLocation}. We would like to submit our formal commercial proposal and technical compliance submittal.`
   );
 
   const handlePrint = () => {

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'aqionprocure • UAE Procurement & Manpower Intelligence',
+  title: 'Aqion Procure AI • UAE Procurement & Manpower Intelligence',
   description: 'Enterprise UAE Technical Services Sourcing, RFQ Generator & Indian/Kerala Manpower Intelligence Portal',
 };
 

@@ -44,7 +44,7 @@ export const CandidateModal: React.FC<CandidateModalProps> = ({
   const salary = candidate.expectedSalaryAed;
 
   const whatsappMessage = encodeURIComponent(
-    `Hello ${name}, We found your technical profile for ${trade} on aqionprocure UAE. We have an immediate requirement for a Dubai MEP project. Are you available for a brief discussion?`
+    `Hello ${name}, We found your technical profile for ${trade} on Aqion Procure AI. We have an immediate requirement for a Dubai MEP project. Are you available for a brief discussion?`
   );
 
   return (
@@ -207,7 +207,7 @@ export const CandidateModal: React.FC<CandidateModalProps> = ({
           </button>
           <button
             onClick={() => {
-              alert(`aqionprocure: Candidate ${name} shortlisted for technical interview!`);
+              alert(`Aqion Procure AI: Candidate ${name} shortlisted for technical interview!`);
               onClose();
             }}
             className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-bold shadow-md shadow-amber-500/25 transition-all active:scale-[0.98]"

@@ -127,7 +127,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
             <div>
               <div className="flex items-center gap-1.5">
                 <h1 className="text-lg font-black text-slate-50 tracking-tight font-sans">
-                  aqion<span className="text-amber-400">procure</span>
+                  Aqion <span className="text-amber-400">Procure AI</span>
                 </h1>
               </div>
               <p className="text-[10px] text-slate-400 font-semibold tracking-wider uppercase">

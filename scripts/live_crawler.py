@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-AqionProcure Live Web Crawler
+Aqion Procure AI Live Web Crawler
 Scrapes live technical worker leads, social comments, and classified listings across UAE.
 """
 
