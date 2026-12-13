@@ -1,0 +1,123 @@
+[
+  {
+    "id": "sample-supplier-construction",
+    "isSample": true,
+    "name": "Sample supplier — construction",
+    "categoryIds": ["construction"],
+    "emirateId": "abu-dhabi",
+    "phone": "+971500000001",
+    "whatsapp": "+971500000001",
+    "email": "sample-supplier-construction@example.com",
+    "contactNote": "Placeholder contact for the sample index. Not a real company."
+  },
+  {
+    "id": "sample-supplier-mep",
+    "isSample": true,
+    "name": "Sample supplier — MEP",
+    "categoryIds": ["mep"],
+    "emirateId": "dubai",
+    "phone": "+971500000002",
+    "whatsapp": "+971500000002",
+    "email": "sample-supplier-mep@example.com",
+    "contactNote": "Placeholder contact for the sample index. Not a real company."
+  },
+  {
+    "id": "sample-supplier-fit-out",
+    "isSample": true,
+    "name": "Sample supplier — fit-out",
+    "categoryIds": ["fit-out"],
+    "emirateId": "sharjah",
+    "phone": "+971500000003",
+    "whatsapp": "+971500000003",
+    "email": "sample-supplier-fit-out@example.com",
+    "contactNote": "Placeholder contact for the sample index. Not a real company."
+  },
+  {
+    "id": "sample-supplier-facilities",
+    "isSample": true,
+    "name": "Sample supplier — facilities",
+    "categoryIds": ["facilities"],
+    "emirateId": "ajman",
+    "phone": "+971500000004",
+    "whatsapp": "+971500000004",
+    "email": "sample-supplier-facilities@example.com",
+    "contactNote": "Placeholder contact for the sample index. Not a real company."
+  },
+  {
+    "id": "sample-supplier-it",
+    "isSample": true,
+    "name": "Sample supplier — IT and telecom",
+    "categoryIds": ["it-telecom"],
+    "emirateId": "ras-al-khaimah",
+    "phone": "+971500000005",
+    "whatsapp": "+971500000005",
+    "email": "sample-supplier-it@example.com",
+    "contactNote": "Placeholder contact for the sample index. Not a real company."
+  },
+  {
+    "id": "sample-supplier-healthcare",
+    "isSample": true,
+    "name": "Sample supplier — healthcare",
+    "categoryIds": ["healthcare"],
+    "emirateId": "fujairah",
+    "phone": "+971500000006",
+    "whatsapp": "+971500000006",
+    "email": "sample-supplier-healthcare@example.com",
+    "contactNote": "Placeholder contact for the sample index. Not a real company."
+  },
+  {
+    "id": "sample-supplier-energy",
+    "isSample": true,
+    "name": "Sample supplier — oil and gas",
+    "categoryIds": ["oil-gas"],
+    "emirateId": "abu-dhabi",
+    "phone": "+971500000007",
+    "whatsapp": "+971500000007",
+    "email": "sample-supplier-energy@example.com",
+    "contactNote": "Placeholder contact for the sample index. Not a real company."
+  },
+  {
+    "id": "sample-supplier-logistics",
+    "isSample": true,
+    "name": "Sample supplier — logistics",
+    "categoryIds": ["logistics"],
+    "emirateId": "umm-al-quwain",
+    "phone": "+971500000008",
+    "whatsapp": "+971500000008",
+    "email": "sample-supplier-logistics@example.com",
+    "contactNote": "Placeholder contact for the sample index. Not a real company."
+  },
+  {
+    "id": "sample-supplier-hospitality",
+    "isSample": true,
+    "name": "Sample supplier — hospitality",
+    "categoryIds": ["hospitality"],
+    "emirateId": "dubai",
+    "phone": "+971500000009",
+    "whatsapp": "+971500000009",
+    "email": "sample-supplier-hospitality@example.com",
+    "contactNote": "Placeholder contact for the sample index. Not a real company."
+  },
+  {
+    "id": "sample-supplier-government",
+    "isSample": true,
+    "name": "Sample supplier — government services",
+    "categoryIds": ["government-services"],
+    "emirateId": "sharjah",
+    "phone": "+971500000010",
+    "whatsapp": "+971500000010",
+    "email": "sample-supplier-government@example.com",
+    "contactNote": "Placeholder contact for the sample index. Not a real company."
+  },
+  {
+    "id": "sample-supplier-goods",
+    "isSample": true,
+    "name": "Sample supplier — general goods",
+    "categoryIds": ["goods-services"],
+    "emirateId": "ajman",
+    "phone": "+971500000011",
+    "whatsapp": "+971500000011",
+    "email": "sample-supplier-goods@example.com",
+    "contactNote": "Placeholder contact for the sample index. Not a real company."
+  }
+]

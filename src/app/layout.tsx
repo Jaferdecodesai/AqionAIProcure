@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'aqionprocure • UAE Procurement & Manpower Intelligence',
-  description: 'Enterprise UAE Technical Services Sourcing, RFQ Generator & Indian/Kerala Manpower Intelligence Portal',
+  title: 'AqionProcure · UAE tenders and RFQs',
+  description:
+    'Open-source procurement workspace for UAE teams. Search sample tenders and RFQs across sectors, filter by category, emirate, and buyer type, and export or share an RFQ.',
 };
 
 export default function RootLayout({
