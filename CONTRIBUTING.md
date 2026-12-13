@@ -1,4 +1,4 @@
-# Contributing to AqionProcure
+# Contributing to Aqion Procure AI
 
 Thanks for helping improve this portal. It is a Next.js app with seeded records under `src/data` and an optional Python crawler in `scripts/live_crawler.py`.
 
@@ -22,8 +22,8 @@ Open a [feature request](.github/ISSUE_TEMPLATE/feature_request.md). Describe th
 2. Clone the repository and install JavaScript dependencies:
 
    ```bash
-   git clone https://github.com/Jaferdecodesai/AqionAIProcure.git
-   cd AqionAIProcure
+   git clone https://github.com/Jaferdecodesai/AqionProcureAI.git
+   cd AqionProcureAI
    npm install
    ```
 

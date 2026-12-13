@@ -163,7 +163,7 @@ export const ProcurementTab: React.FC<ProcurementTabProps> = ({
     const csvContent = 'data:text/csv;charset=utf-8,' + encodeURIComponent(csvRows.join('\n'));
     const link = document.createElement('a');
     link.setAttribute('href', csvContent);
-    link.setAttribute('download', `aqionprocure_UAE_Tenders_${Date.now()}.csv`);
+    link.setAttribute('download', `AqionProcureAI_UAE_Tenders_${Date.now()}.csv`);
     document.body.appendChild(link);
     link.click();
     link.remove();
@@ -398,7 +398,7 @@ export const ProcurementTab: React.FC<ProcurementTabProps> = ({
           {filteredTenders.map(tender => {
             const cleanWhatsapp = tender.whatsapp.replace(/[^0-9]/g, '');
             const proposalMsg = encodeURIComponent(
-              `Hello ${tender.contactPerson} (${tender.clientEntity}), we saw your requirement ${tender.tenderRefNo}: "${tender.title}" for ${tender.specificService} in ${tender.siteLocation} on aqionprocure. We would like to submit our quotation and technical proposal.`
+              `Hello ${tender.contactPerson} (${tender.clientEntity}), we saw your requirement ${tender.tenderRefNo}: "${tender.title}" for ${tender.specificService} in ${tender.siteLocation} on Aqion Procure AI. We would like to submit our quotation and technical proposal.`
             );
 
             return (
@@ -536,7 +536,7 @@ export const ProcurementTab: React.FC<ProcurementTabProps> = ({
                 {filteredTenders.map(tender => {
                   const cleanWhatsapp = tender.whatsapp.replace(/[^0-9]/g, '');
                   const proposalMsg = encodeURIComponent(
-                    `Hello ${tender.contactPerson} (${tender.clientEntity}), we saw your requirement ${tender.tenderRefNo}: "${tender.title}" on aqionprocure.`
+                    `Hello ${tender.contactPerson} (${tender.clientEntity}), we saw your requirement ${tender.tenderRefNo}: "${tender.title}" on Aqion Procure AI.`
                   );
 
                   return (

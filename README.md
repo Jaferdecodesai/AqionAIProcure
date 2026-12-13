@@ -1,6 +1,6 @@
-# AqionProcure
+# Aqion Procure AI
 
-A Next.js portal for browsing seeded UAE tender and RFQ records, Indian recruitment contacts, and technical-worker leads in one dark-themed UI.
+Open Source Next.js portal for browsing seeded UAE tender and RFQ records, Indian recruitment contacts, and technical-worker leads in one dark-themed UI.
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Next.js](https://img.shields.io/badge/Next.js-14-black)](https://nextjs.org/)
@@ -8,7 +8,7 @@ A Next.js portal for browsing seeded UAE tender and RFQ records, Indian recruitm
 
 ## Overview
 
-Procurement and manpower desks often keep UAE MEP and fit-out requirements, vendor contacts, and overseas technician leads in separate notes. AqionProcure loads those records from files in this repository and lets you search, filter, export, and open a WhatsApp or phone link from the browser.
+Procurement and manpower desks often keep UAE MEP and fit-out requirements, vendor contacts, and overseas technician leads in separate notes. Aqion Procure AI loads those records from files in this repository and lets you search, filter, export, and open a WhatsApp or phone link from the browser.
 
 The tender list, agencies, vendors, and most worker profiles are committed seed data. They are not fetched live from Tejari, DEWA, Dubai Municipality, or other portals. One optional Python script can open public TikTok tag pages and a YellowPages URL with Playwright and write matches into `src/data/liveScrapedLeads.json`.
 
@@ -62,8 +62,8 @@ The home page reads the TypeScript seed modules directly. `GET /api/scrape` filt
 ## Local setup
 
 ```bash
-git clone https://github.com/Jaferdecodesai/AqionAIProcure.git
-cd AqionAIProcure
+git clone https://github.com/Jaferdecodesai/AqionProcureAI.git
+cd AqionProcureAI
 npm install
 ```
 
@@ -171,7 +171,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Please follow the [Code of Conduct](CODE
 
 ## License
 
-AqionProcure is released under the [MIT License](LICENSE). It is maintained by [AqionLabs](https://aqionlabs.ai).
+Aqion Procure AI is released under the [MIT License](LICENSE). It is maintained by [AqionLabs](https://aqionlabs.ai).
 
 Bundled third-party assets keep their own licenses (for example CC BY music credits and fonts). npm dependencies keep the licenses recorded in `package-lock.json`.
 

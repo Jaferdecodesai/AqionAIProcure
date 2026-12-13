@@ -39,7 +39,7 @@ export const RfqModal: React.FC<RfqModalProps> = ({
     initialService?.id || ''
   );
   const [projectTitle, setProjectTitle] = useState<string>(
-    initialService ? `aqionprocure RFQ: ${initialService.name}` : 'aqionprocure RFQ - UAE Technical Works'
+    initialService ? `Aqion Procure AI RFQ: ${initialService.name}` : 'Aqion Procure AI RFQ - UAE Technical Works'
   );
   const [emirate, setEmirate] = useState<string>('Dubai');
   const [siteLocation, setSiteLocation] = useState<string>('Downtown Dubai / Business Bay');
@@ -63,7 +63,7 @@ export const RfqModal: React.FC<RfqModalProps> = ({
     const newCat = serviceCategories.find(c => c.title === catTitle);
     if (newCat && newCat.services.length > 0) {
       setSelectedServiceId(newCat.services[0].id);
-      setProjectTitle(`aqionprocure RFQ: ${newCat.services[0].name}`);
+      setProjectTitle(`Aqion Procure AI RFQ: ${newCat.services[0].name}`);
     }
   };
 
@@ -71,7 +71,7 @@ export const RfqModal: React.FC<RfqModalProps> = ({
     setSelectedServiceId(serviceId);
     const s = currentCategoryObj?.services.find(item => item.id === serviceId);
     if (s) {
-      setProjectTitle(`aqionprocure RFQ: ${s.name}`);
+      setProjectTitle(`Aqion Procure AI RFQ: ${s.name}`);
     }
   };
 
@@ -89,7 +89,7 @@ export const RfqModal: React.FC<RfqModalProps> = ({
 
   const handleExportJson = () => {
     const rfqData = {
-      system: 'aqionprocure UAE',
+      system: 'Aqion Procure AI UAE',
       rfqNumber: `AQ-RFQ-${Date.now().toString().slice(-6)}`,
       projectTitle,
       category: selectedCategory,
@@ -109,7 +109,7 @@ export const RfqModal: React.FC<RfqModalProps> = ({
     const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(rfqData, null, 2));
     const downloadAnchor = document.createElement('a');
     downloadAnchor.setAttribute("href", dataStr);
-    downloadAnchor.setAttribute("download", `aqionprocure_RFQ_${projectTitle.replace(/\s+/g, '_')}.json`);
+    downloadAnchor.setAttribute("download", `AqionProcureAI_RFQ_${projectTitle.replace(/\s+/g, '_')}.json`);
     document.body.appendChild(downloadAnchor);
     downloadAnchor.click();
     downloadAnchor.remove();
@@ -130,7 +130,7 @@ export const RfqModal: React.FC<RfqModalProps> = ({
                   {isGenerated ? 'Generated RFQ Document' : 'Create Procurement Request (BoQ RFQ)'}
                 </h2>
                 <span className="px-2 py-0.5 rounded text-[10px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30">
-                  aqionprocure
+                  Aqion Procure AI
                 </span>
               </div>
               <p className="text-xs text-slate-400">
@@ -360,7 +360,7 @@ export const RfqModal: React.FC<RfqModalProps> = ({
               <div className="flex justify-between items-start border-b border-slate-700/60 pb-4">
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-mono text-amber-300 font-bold">aqionprocure UAE</span>
+                    <span className="text-xs font-mono text-amber-300 font-bold">Aqion Procure AI UAE</span>
                     <span className="text-slate-300">•</span>
                     <span className="text-xs text-slate-400">Official RFQ</span>
                   </div>
@@ -483,7 +483,7 @@ export const RfqModal: React.FC<RfqModalProps> = ({
                 </button>
                 <button
                   onClick={() => {
-                    alert(`aqionprocure: RFQ dispatched successfully to ${selectedVendorIds.length > 0 ? selectedVendorIds.length : 'selected'} UAE vendors!`);
+                    alert(`Aqion Procure AI: RFQ dispatched successfully to ${selectedVendorIds.length > 0 ? selectedVendorIds.length : 'selected'} UAE vendors!`);
                     onClose();
                   }}
                   className="flex items-center gap-1.5 px-5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-slate-950 text-xs font-bold shadow-md shadow-emerald-600/20 transition-all active:scale-[0.98]"

@@ -222,7 +222,7 @@ export default function Home() {
           <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
             <div className="flex items-center gap-2">
               <div className="w-2 h-2 rounded-full bg-emerald-500"></div>
-              <span className="font-bold text-slate-100">AqionProcure UAE</span>
+              <span className="font-bold text-slate-100">Aqion Procure AI</span>
               <span>• ORJ Technical Manpower Dispatch</span>
               <span>• Port 3007 Operational</span>
             </div>

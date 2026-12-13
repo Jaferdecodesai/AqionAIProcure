@@ -54,7 +54,7 @@ export const ManpowerTab: React.FC<ManpowerTabProps> = ({
   const [scraperKeyword, setScraperKeyword] = useState<string>('Kerala Electrician HVAC Gulf Jobs 2026');
   const [isScrapingRunning, setIsScrapingRunning] = useState<boolean>(false);
   const [scrapeTerminalLogs, setScrapeTerminalLogs] = useState<string[]>([
-    '[INIT] aqionprocure Scraper Engine v4.2 Ready on Port 3007.',
+    '[INIT] Aqion Procure AI Scraper Engine v4.2 Ready on Port 3007.',
     '[CONNECT] UAE Procurement <-> Indian Overseas Recruitment Gateway Active.',
     '[INDEX] 8 Kerala MEA Agencies, 10 FB Ad Leads, 9 Job Portal Techs Loaded in Memory.'
   ]);
@@ -178,7 +178,7 @@ export const ManpowerTab: React.FC<ManpowerTabProps> = ({
     const csvContent = 'data:text/csv;charset=utf-8,' + encodeURIComponent(csvRows.join('\n'));
     const link = document.createElement('a');
     link.setAttribute('href', csvContent);
-    link.setAttribute('download', `aqionprocure_Manpower_${activeSubTab}_export_${Date.now()}.csv`);
+    link.setAttribute('download', `AqionProcureAI_Manpower_${activeSubTab}_export_${Date.now()}.csv`);
     document.body.appendChild(link);
     link.click();
     link.remove();
@@ -383,7 +383,7 @@ export const ManpowerTab: React.FC<ManpowerTabProps> = ({
           {filteredAgencies.map(agency => {
             const cleanWhatsapp = agency.whatsapp.replace(/[^0-9]/g, '');
             const inquiryMsg = encodeURIComponent(
-              `Hello ${agency.contactPerson} (${agency.agencyName}), we are contacting you from aqionprocure UAE regarding recruitment of skilled Electricians, HVAC, and Plumbers from Kerala. Please share current candidate mobilization roster.`
+              `Hello ${agency.contactPerson} (${agency.agencyName}), we are contacting you from Aqion Procure AI UAE regarding recruitment of skilled Electricians, HVAC, and Plumbers from Kerala. Please share current candidate mobilization roster.`
             );
 
             return (
@@ -464,7 +464,7 @@ export const ManpowerTab: React.FC<ManpowerTabProps> = ({
 
                   <div className="flex items-center gap-2">
                     <a
-                      href={`mailto:${agency.email}?subject=aqionprocure UAE Manpower Inquiry`}
+                      href={`mailto:${agency.email}?subject=Aqion Procure AI UAE Manpower Inquiry`}
                       className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 transition-all"
                       title="Email Agency"
                     >
@@ -537,7 +537,7 @@ export const ManpowerTab: React.FC<ManpowerTabProps> = ({
                   {filteredCommentLeads.map(lead => {
                     const cleanWhatsapp = lead.whatsapp.replace(/[^0-9]/g, '');
                     const waMsg = encodeURIComponent(
-                      `Hello ${lead.candidateName}, We saw your inquiry for ${lead.trade} in UAE on aqionprocure. We have immediate visa and spot deployment for a Dubai MEP project. Please reply if you are available.`
+                      `Hello ${lead.candidateName}, We saw your inquiry for ${lead.trade} in UAE on Aqion Procure AI. We have immediate visa and spot deployment for a Dubai MEP project. Please reply if you are available.`
                     );
 
                     return (
@@ -646,7 +646,7 @@ export const ManpowerTab: React.FC<ManpowerTabProps> = ({
           {filteredTechnicians.map(tech => {
             const cleanWhatsapp = tech.whatsappNumber.replace(/[^0-9]/g, '');
             const waMsg = encodeURIComponent(
-              `Hello ${tech.fullName}, we saw your profile for ${tech.primaryTrade} in ${tech.sourcePortal} on aqionprocure. We have an urgent requirement in UAE with free visa & accommodation. Are you available?`
+              `Hello ${tech.fullName}, we saw your profile for ${tech.primaryTrade} in ${tech.sourcePortal} on Aqion Procure AI. We have an urgent requirement in UAE with free visa & accommodation. Are you available?`
             );
 
             return (
@@ -742,7 +742,7 @@ export const ManpowerTab: React.FC<ManpowerTabProps> = ({
             <div>
               <div className="flex items-center gap-2">
                 <Terminal className="w-5 h-5 text-emerald-400" />
-                <h3 className="text-base font-bold text-slate-50">aqionprocure Live Web Scraper & Intelligence Hub</h3>
+                <h3 className="text-base font-bold text-slate-50">Aqion Procure AI Live Web Scraper & Intelligence Hub</h3>
               </div>
               <p className="text-xs text-slate-400 mt-1">
                 Configure live crawler parameters across Facebook Recruitment Pages, UAE Procurement Portals, and Indian Job Registries

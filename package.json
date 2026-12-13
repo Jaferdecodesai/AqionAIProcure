@@ -1,17 +1,20 @@
 {
-  "name": "procurement-manpower-portal",
+  "name": "aqionprocureai",
   "version": "1.0.0",
   "private": true,
   "license": "MIT",
   "description": "Next.js portal for browsing seeded UAE tender and RFQ records, Indian recruitment contacts, and technical-worker leads, with search, export, and an optional Playwright crawler.",
   "author": "Mohammed Jafer <jaferm@aqionlabs.com> (https://aqionlabs.ai)",
-  "homepage": "https://github.com/Jaferdecodesai/AqionAIProcure",
+  "homepage": "https://github.com/Jaferdecodesai/AqionProcureAI",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Jaferdecodesai/AqionAIProcure.git"
+    "url": "git+https://github.com/Jaferdecodesai/AqionProcureAI.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jaferdecodesai/AqionProcureAI/issues"
   },
   "keywords": [
-    "aqionprocure",
+    "aqionprocureai",
     "procurement",
     "uae",
     "tenders",

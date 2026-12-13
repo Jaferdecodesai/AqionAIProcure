@@ -8,7 +8,7 @@ assignees: ""
 
 ## Problem
 
-What is difficult or missing when you use AqionProcure today?
+What is difficult or missing when you use Aqion Procure AI today?
 
 ## Proposed change
 
