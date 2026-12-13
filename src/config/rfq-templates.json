@@ -1,0 +1,90 @@
+{
+  "construction": {
+    "defaultUnit": "package",
+    "scopePrompts": [
+      "Describe the works and the drawings or specifications the bidder must price",
+      "State the site, access rules, and the programme the buyer expects",
+      "List exclusions, warranties, and the documents that must come back with the bid"
+    ]
+  },
+  "mep": {
+    "defaultUnit": "package",
+    "scopePrompts": [
+      "Name the mechanical, electrical, or plumbing systems in scope",
+      "State design responsibility, testing, and commissioning the buyer expects",
+      "List the standards and approvals the buyer will require — do not assume a single utility"
+    ]
+  },
+  "fit-out": {
+    "defaultUnit": "package",
+    "scopePrompts": [
+      "Describe the areas, finishes, and the finishes schedule",
+      "State the programme and what must stay in operation during the works",
+      "List samples, mock-ups, and handover documents"
+    ]
+  },
+  "facilities": {
+    "defaultUnit": "month",
+    "scopePrompts": [
+      "List the sites and whether the service is hard, soft, or both",
+      "State service hours and the response times the buyer wants",
+      "Describe reporting, spare parts, and how the contract will be measured"
+    ]
+  },
+  "it-telecom": {
+    "defaultUnit": "lot",
+    "scopePrompts": [
+      "Describe the systems, users, and locations",
+      "State support hours, warranty, and any data-residency needs",
+      "List licences, delivery, and acceptance tests"
+    ]
+  },
+  "healthcare": {
+    "defaultUnit": "lot",
+    "scopePrompts": [
+      "Describe the supplies or services, quantities, and delivery points",
+      "State shelf life, storage, and the regulatory documents the buyer requires",
+      "List training, installation, or consumables included in the price"
+    ]
+  },
+  "oil-gas": {
+    "defaultUnit": "package",
+    "scopePrompts": [
+      "Describe the goods or services and the site conditions",
+      "State the HSE documents and competencies the buyer requires",
+      "List delivery, inspection, and documentation deliverables"
+    ]
+  },
+  "logistics": {
+    "defaultUnit": "shipment",
+    "scopePrompts": [
+      "Describe lanes, cargo, and frequency",
+      "State incoterms, insurance, and custody the buyer expects",
+      "List tracking, claims, and the service levels to quote"
+    ]
+  },
+  "hospitality": {
+    "defaultUnit": "month",
+    "scopePrompts": [
+      "Name the property or outlet and the service period",
+      "Describe staffing, hours, and brand standards the buyer will issue",
+      "List equipment, consumables, and reporting included in the price"
+    ]
+  },
+  "government-services": {
+    "defaultUnit": "package",
+    "scopePrompts": [
+      "Describe the public service or deliverable",
+      "State the period, locations, and the reporting the buyer expects",
+      "List eligibility documents the buyer requires with the bid"
+    ]
+  },
+  "goods-services": {
+    "defaultUnit": "unit",
+    "scopePrompts": [
+      "List the items or services, quantities, and the delivery emirate",
+      "State warranty, lead time, and whether partial delivery is allowed",
+      "Note any samples or alternatives the buyer will accept"
+    ]
+  }
+}

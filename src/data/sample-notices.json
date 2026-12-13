@@ -1,0 +1,343 @@
+[
+  {
+    "id": "sample-construction-001",
+    "kind": "tender",
+    "isSample": true,
+    "reference": "SAMPLE-CONST-001",
+    "title": "Sample package — civil works for a public building",
+    "buyerName": "Sample buyer — government",
+    "buyerTypeId": "government",
+    "categoryId": "construction",
+    "emirateId": "abu-dhabi",
+    "location": "Sample site, Abu Dhabi",
+    "summary": "Synthetic tender for structural and civil works. Not a notice published on any portal.",
+    "scopeItems": [
+      "Price the drawings and specifications the buyer will issue",
+      "Include a programme and a list of exclusions",
+      "Name the site-access rules the buyer will set"
+    ],
+    "illustrativeBudgetAed": 1000000,
+    "deadline": "2027-01-20",
+    "urgencyId": "standard",
+    "contactName": "Sample procurement contact",
+    "contactRole": "Procurement",
+    "phone": "+971500000101",
+    "whatsapp": "+971500000101",
+    "email": "sample-construction@example.com",
+    "postedDate": "2026-12-01",
+    "requirements": [
+      "Valid UAE trade licence for the works described",
+      "Insurance and HSE documents the buyer specifies"
+    ]
+  },
+  {
+    "id": "sample-mep-001",
+    "kind": "rfq",
+    "isSample": true,
+    "reference": "SAMPLE-MEP-001",
+    "title": "Sample RFQ — building services package",
+    "buyerName": "Sample buyer — developer",
+    "buyerTypeId": "developer",
+    "categoryId": "mep",
+    "emirateId": "dubai",
+    "location": "Sample site, Dubai",
+    "summary": "Synthetic request for a mechanical, electrical, and plumbing package. MEP is one category in the taxonomy, not the whole product.",
+    "scopeItems": [
+      "Quote the systems named in the buyer's scope",
+      "State testing and commissioning included in the price",
+      "List the approvals the buyer requires for this site"
+    ],
+    "illustrativeBudgetAed": 250000,
+    "deadline": "2026-12-18",
+    "urgencyId": "urgent",
+    "contactName": "Sample procurement contact",
+    "contactRole": "Commercial",
+    "phone": "+971500000102",
+    "whatsapp": "+971500000102",
+    "email": "sample-mep@example.com",
+    "postedDate": "2026-12-08",
+    "requirements": [
+      "Trade licence covering the systems being quoted",
+      "Method statement if the buyer asks for one"
+    ]
+  },
+  {
+    "id": "sample-fitout-001",
+    "kind": "tender",
+    "isSample": true,
+    "reference": "SAMPLE-FITOUT-001",
+    "title": "Sample package — interior fit-out of an office floor",
+    "buyerName": "Sample buyer — private company",
+    "buyerTypeId": "private",
+    "categoryId": "fit-out",
+    "emirateId": "sharjah",
+    "location": "Sample site, Sharjah",
+    "summary": "Synthetic fit-out tender. Fit-out is an optional category.",
+    "scopeItems": [
+      "Price finishes against the buyer's schedule",
+      "State what must stay in use during the works",
+      "Include samples and a handover checklist"
+    ],
+    "illustrativeBudgetAed": 180000,
+    "deadline": "2027-01-10",
+    "urgencyId": "standard",
+    "contactName": "Sample procurement contact",
+    "contactRole": "Project buyer",
+    "phone": "+971500000103",
+    "whatsapp": "+971500000103",
+    "email": "sample-fitout@example.com",
+    "postedDate": "2026-12-02",
+    "requirements": [
+      "Relevant contracting licence",
+      "Programme with the buyer's access windows"
+    ]
+  },
+  {
+    "id": "sample-facilities-001",
+    "kind": "rfq",
+    "isSample": true,
+    "reference": "SAMPLE-FM-001",
+    "title": "Sample RFQ — annual facilities services",
+    "buyerName": "Sample buyer — facilities operator",
+    "buyerTypeId": "facilities-operator",
+    "categoryId": "facilities",
+    "emirateId": "ajman",
+    "location": "Sample sites, Ajman",
+    "summary": "Synthetic request for planned and reactive maintenance across several sites.",
+    "scopeItems": [
+      "Cover the sites and hours the buyer lists",
+      "Quote response times as a service level, not a fixed market rate",
+      "Describe reporting and spare-parts handling"
+    ],
+    "illustrativeBudgetAed": 420000,
+    "deadline": "2027-02-15",
+    "urgencyId": "extended",
+    "contactName": "Sample procurement contact",
+    "contactRole": "Contracts",
+    "phone": "+971500000104",
+    "whatsapp": "+971500000104",
+    "email": "sample-facilities@example.com",
+    "postedDate": "2026-12-03",
+    "requirements": [
+      "Company profile and the licences the buyer requests",
+      "Proposed team structure for the sites"
+    ]
+  },
+  {
+    "id": "sample-it-001",
+    "kind": "tender",
+    "isSample": true,
+    "reference": "SAMPLE-IT-001",
+    "title": "Sample package — network and end-user equipment",
+    "buyerName": "Sample buyer — semi-government",
+    "buyerTypeId": "semi-government",
+    "categoryId": "it-telecom",
+    "emirateId": "ras-al-khaimah",
+    "location": "Sample offices, Ras Al Khaimah",
+    "summary": "Synthetic IT tender for equipment, installation, and a support window.",
+    "scopeItems": [
+      "Quote hardware, licences, and installation as separate lines",
+      "State support hours and warranty",
+      "Note any data-residency limits the buyer sets"
+    ],
+    "illustrativeBudgetAed": 900000,
+    "deadline": "2026-12-14",
+    "urgencyId": "emergency",
+    "contactName": "Sample procurement contact",
+    "contactRole": "IT procurement",
+    "phone": "+971500000105",
+    "whatsapp": "+971500000105",
+    "email": "sample-it@example.com",
+    "postedDate": "2026-12-10",
+    "requirements": [
+      "Authorised reseller or integrator status if the buyer requires it",
+      "Delivery schedule by site"
+    ]
+  },
+  {
+    "id": "sample-health-001",
+    "kind": "rfq",
+    "isSample": true,
+    "reference": "SAMPLE-HEALTH-001",
+    "title": "Sample RFQ — medical consumables",
+    "buyerName": "Sample buyer — government",
+    "buyerTypeId": "government",
+    "categoryId": "healthcare",
+    "emirateId": "fujairah",
+    "location": "Sample clinic, Fujairah",
+    "summary": "Synthetic request for clinical consumables. Regulatory documents are whatever the buyer asks for.",
+    "scopeItems": [
+      "Quote the items, pack sizes, and shelf life",
+      "State storage and delivery conditions",
+      "Attach the product documents the buyer lists"
+    ],
+    "illustrativeBudgetAed": 600000,
+    "deadline": "2027-01-05",
+    "urgencyId": "urgent",
+    "contactName": "Sample procurement contact",
+    "contactRole": "Supplies",
+    "phone": "+971500000106",
+    "whatsapp": "+971500000106",
+    "email": "sample-healthcare@example.com",
+    "postedDate": "2026-12-04",
+    "requirements": [
+      "Trade licence for medical supplies if the buyer requires it",
+      "Product documents named in the RFQ"
+    ]
+  },
+  {
+    "id": "sample-energy-001",
+    "kind": "tender",
+    "isSample": true,
+    "reference": "SAMPLE-ENERGY-001",
+    "title": "Sample package — site services for an energy facility",
+    "buyerName": "Sample buyer — semi-government",
+    "buyerTypeId": "semi-government",
+    "categoryId": "oil-gas",
+    "emirateId": "abu-dhabi",
+    "location": "Sample facility, Abu Dhabi",
+    "summary": "Synthetic energy-sector package. HSE rules are the buyer's, not a preset.",
+    "scopeItems": [
+      "Describe how the works will be done under the buyer's permit system",
+      "List competencies the buyer requires on site",
+      "Include inspection and as-built documents in the price"
+    ],
+    "illustrativeBudgetAed": 750000,
+    "deadline": "2027-01-28",
+    "urgencyId": "standard",
+    "contactName": "Sample procurement contact",
+    "contactRole": "Contracts",
+    "phone": "+971500000107",
+    "whatsapp": "+971500000107",
+    "email": "sample-energy@example.com",
+    "postedDate": "2026-12-05",
+    "requirements": [
+      "HSE documents the buyer specifies",
+      "Relevant trade licence"
+    ]
+  },
+  {
+    "id": "sample-logistics-001",
+    "kind": "rfq",
+    "isSample": true,
+    "reference": "SAMPLE-LOG-001",
+    "title": "Sample RFQ — inland freight and warehousing",
+    "buyerName": "Sample buyer — private company",
+    "buyerTypeId": "private",
+    "categoryId": "logistics",
+    "emirateId": "umm-al-quwain",
+    "location": "Sample warehouse, Umm Al Quwain",
+    "summary": "Synthetic logistics request. Incoterms and lanes are filled in by the buyer.",
+    "scopeItems": [
+      "Quote the lanes and frequency the buyer names",
+      "State custody, insurance, and tracking",
+      "Describe claims handling"
+    ],
+    "illustrativeBudgetAed": 300000,
+    "deadline": "2027-02-01",
+    "urgencyId": "extended",
+    "contactName": "Sample procurement contact",
+    "contactRole": "Logistics buyer",
+    "phone": "+971500000108",
+    "whatsapp": "+971500000108",
+    "email": "sample-logistics@example.com",
+    "postedDate": "2026-12-06",
+    "requirements": [
+      "Transport or warehouse licence as the buyer requires",
+      "Sample transit-time commitment"
+    ]
+  },
+  {
+    "id": "sample-hospitality-001",
+    "kind": "tender",
+    "isSample": true,
+    "reference": "SAMPLE-HOSP-001",
+    "title": "Sample package — housekeeping services for a hotel",
+    "buyerName": "Sample buyer — private company",
+    "buyerTypeId": "private",
+    "categoryId": "hospitality",
+    "emirateId": "dubai",
+    "location": "Sample property, Dubai",
+    "summary": "Synthetic hospitality services tender for a single property.",
+    "scopeItems": [
+      "Cover the outlets and hours the buyer lists",
+      "Quote consumables separately if they are not included",
+      "Describe supervision and reporting"
+    ],
+    "illustrativeBudgetAed": 210000,
+    "deadline": "2027-01-12",
+    "urgencyId": "standard",
+    "contactName": "Sample procurement contact",
+    "contactRole": "Hotel procurement",
+    "phone": "+971500000109",
+    "whatsapp": "+971500000109",
+    "email": "sample-hospitality@example.com",
+    "postedDate": "2026-12-07",
+    "requirements": [
+      "Company profile and the licences the buyer requests",
+      "Proposed roster, without naming real people"
+    ]
+  },
+  {
+    "id": "sample-gov-001",
+    "kind": "rfq",
+    "isSample": true,
+    "reference": "SAMPLE-GOV-001",
+    "title": "Sample RFQ — public information services",
+    "buyerName": "Sample buyer — government",
+    "buyerTypeId": "government",
+    "categoryId": "government-services",
+    "emirateId": "sharjah",
+    "location": "Sample offices, Sharjah",
+    "summary": "Synthetic request for a service bought for a public programme. This category is for work that does not fit a specialist trade.",
+    "scopeItems": [
+      "Describe the deliverable and the period",
+      "State reporting and languages",
+      "List eligibility documents the buyer wants with the quote"
+    ],
+    "illustrativeBudgetAed": 150000,
+    "deadline": "2026-12-20",
+    "urgencyId": "urgent",
+    "contactName": "Sample procurement contact",
+    "contactRole": "Procurement",
+    "phone": "+971500000110",
+    "whatsapp": "+971500000110",
+    "email": "sample-government@example.com",
+    "postedDate": "2026-12-09",
+    "requirements": [
+      "Trade licence matching the service",
+      "Conflict-of-interest declaration if the buyer asks"
+    ]
+  },
+  {
+    "id": "sample-goods-001",
+    "kind": "tender",
+    "isSample": true,
+    "reference": "SAMPLE-GOODS-001",
+    "title": "Sample package — general office goods",
+    "buyerName": "Sample buyer — facilities operator",
+    "buyerTypeId": "facilities-operator",
+    "categoryId": "goods-services",
+    "emirateId": "ajman",
+    "location": "Sample delivery point, Ajman",
+    "summary": "Synthetic catalogue tender for everyday goods. Prices in the file are illustrative placeholders.",
+    "scopeItems": [
+      "Price the item list the buyer attaches",
+      "State lead time and whether partial delivery is allowed",
+      "Note warranty and substitutes the buyer will accept"
+    ],
+    "illustrativeBudgetAed": 80000,
+    "deadline": "2027-03-01",
+    "urgencyId": "extended",
+    "contactName": "Sample procurement contact",
+    "contactRole": "Buyer",
+    "phone": "+971500000111",
+    "whatsapp": "+971500000111",
+    "email": "sample-goods@example.com",
+    "postedDate": "2026-12-01",
+    "requirements": [
+      "Trade licence",
+      "Delivery terms to the named emirate"
+    ]
+  }
+]

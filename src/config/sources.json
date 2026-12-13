@@ -1,0 +1,157 @@
+{
+  "sources": [
+    {
+      "id": "uae-tendering-guide",
+      "name": "UAE Government — tendering and awarding guide",
+      "url": "https://u.ae/en/information-and-services/business/Managing-and-growing-your-business/ppp/government-tendering-and-awarding",
+      "coverage": "Directory of official federal and emirate systems. Not a tender board.",
+      "crawlEnabled": false,
+      "crawlStatus": "not-a-feed",
+      "notes": "Official u.ae page describing federal procurement, Dubai eSupply and iSupplier, Sharjah eProcurement, and Ras Al Khaimah vendor registration. It is a guide, so it is not crawled."
+    },
+    {
+      "id": "mof-digital-procurement",
+      "name": "Ministry of Finance — Digital Procurement Platform",
+      "url": "https://procurement.gov.ae/",
+      "coverage": "Federal government entities, all sectors.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "Documented by the Ministry of Finance (mof.gov.ae government procurement pages). Sign-in uses UAE PASS. Automated collection is off: the portal is account-gated and its terms for crawling were not confirmed."
+    },
+    {
+      "id": "mof-procurement-overview",
+      "name": "Ministry of Finance — government procurement overview",
+      "url": "https://mof.gov.ae/en/public-finance/government-procurement/",
+      "coverage": "Federal supplier register and procurement policy. Not a notice feed.",
+      "crawlEnabled": false,
+      "crawlStatus": "not-a-feed",
+      "notes": "Public overview of the Federal Supplier Register, the Digital Procurement Platform, and the federal catalogue."
+    },
+    {
+      "id": "adgpg",
+      "name": "Abu Dhabi Government Procurement Gate",
+      "url": "https://www.adgpg.gov.ae/",
+      "coverage": "Abu Dhabi government entities, all sectors.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "Official Abu Dhabi government procurement site. A public tenders index is linked from the supplier area. Automated collection is off until crawl terms are confirmed. Supplier sign-in is at supplier.adgpg.gov.ae."
+    },
+    {
+      "id": "dubai-esupply",
+      "name": "Dubai Government eSupply",
+      "url": "https://esupply.dubai.gov.ae/esupply/web/index.html",
+      "coverage": "Dubai government entities, all sectors. u.ae and dubai.ae describe it as the official Dubai government procurement portal.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "Bidding is account-gated. Supplier support on the official portal is provided through Tejari/JAGGAER. A separate Tejari notice-board URL was not added. Crawl terms were not confirmed."
+    },
+    {
+      "id": "dubai-isupplier",
+      "name": "Digital Dubai iSupplier",
+      "url": "https://isupplier.dubai.gov.ae/",
+      "coverage": "Dubai government supplier portal used for tenders, purchase orders, and invoices. Separate from eSupply.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "Service URL published by Digital Dubai (partners portal and login-isupplier.dubai.gov.ae). Login is required. Crawl terms were not confirmed."
+    },
+    {
+      "id": "digital-dubai-tenders",
+      "name": "Digital Dubai — published tenders",
+      "url": "https://www.digitaldubai.ae/tenders",
+      "coverage": "Tenders published by Digital Dubai.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "Public page for Digital Dubai supplier tenders. Not crawled: collection terms were not confirmed."
+    },
+    {
+      "id": "dewa-procurement",
+      "name": "DEWA supplier procurement",
+      "url": "https://www.dewa.gov.ae/en/supplier/main-services/procurement",
+      "coverage": "Dubai Electricity and Water Authority only. Utilities and the goods and services that entity buys — not a multi-entity gate.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "Documented DEWA procurement page. Vendor access uses the DEWA supplier portal. Included so a utilities team can see the official entry point. Crawl terms were not confirmed. u.ae also notes Dubai Police has its own tendering platform; that URL is a separate TBD row."
+    },
+    {
+      "id": "sharjah-eprocurement",
+      "name": "Sharjah Finance Department eProcurement",
+      "url": "https://www.eprocurement.sfd.gov.ae/web/login-1.html",
+      "coverage": "Sharjah government entities.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "Official Sharjah Finance Department portal (also described on u.ae). Login or registration is required to participate. Crawl terms were not confirmed."
+    },
+    {
+      "id": "ajman-tawreed",
+      "name": "Ajman Tawreed",
+      "url": "https://tawreed.ajman.ae/",
+      "coverage": "Ajman government and semi-government entities. Supplier registration is with the Department of Finance.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "URL published by the Government of Ajman (ajman.ae supplier registry) and by Ajman Municipality. Crawl terms were not confirmed."
+    },
+    {
+      "id": "ajman-dof-tenders",
+      "name": "Ajman Department of Finance — public tender list",
+      "url": "https://ajmandof.ae/en/tenders/",
+      "coverage": "Public list of Ajman government and semi-government tenders.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "Public listings on the Department of Finance site include named procurement contacts. Automated collection is off for that reason, and because crawl terms were not confirmed."
+    },
+    {
+      "id": "rak-psd-supply",
+      "name": "Ras Al Khaimah Public Services Department — RakSupply",
+      "url": "https://supply.rak.ae/",
+      "coverage": "Public Services Department of Ras Al Khaimah. Not the whole emirate government.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "Official PSD supply portal (Coupa). Vendor registration for the wider RAK government is a separate Department of Finance process. Crawl terms were not confirmed."
+    },
+    {
+      "id": "rak-finance-vendors",
+      "name": "Ras Al Khaimah Department of Finance — vendor registration",
+      "url": "https://finance.rak.ae/services",
+      "coverage": "Approved-supplier registration for the Government of Ras Al Khaimah. Not a notice feed.",
+      "crawlEnabled": false,
+      "crawlStatus": "not-a-feed",
+      "notes": "Registration is by completed forms emailed to the department. u.ae points suppliers here before they bid with RAK government entities."
+    },
+    {
+      "id": "fujairah-municipality-bids",
+      "name": "Fujairah Municipality — auctions and tenders",
+      "url": "https://www.fujmun.gov.ae/bids.aspx?lang=en",
+      "coverage": "Fujairah Municipality only.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "Entity tender page, not an emirate-wide gate. Crawl terms were not confirmed."
+    },
+    {
+      "id": "fujairah-public-works-tenders",
+      "name": "Fujairah Public Works and Agriculture — tenders",
+      "url": "https://pwad.fujairah.ae/en/tenders",
+      "coverage": "Department of Public Works and Agriculture, Fujairah only.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "Entity tender page. Crawl terms were not confirmed."
+    },
+    {
+      "id": "uaq-procurement",
+      "name": "Umm Al Quwain government procurement",
+      "url": null,
+      "coverage": "Umm Al Quwain.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "[TBD] A public portal URL was not confirmed. Left out of the crawler and not linked from the directory."
+    },
+    {
+      "id": "dubai-police-procurement",
+      "name": "Dubai Police tendering platform",
+      "url": null,
+      "coverage": "Dubai Police.",
+      "crawlEnabled": false,
+      "crawlStatus": "tbd",
+      "notes": "[TBD] u.ae states that Dubai Police has its own tendering platform. The public URL was not confirmed, so it is not linked or crawled."
+    }
+  ]
+}

@@ -1,85 +1,83 @@
-# AqionProcure 🇦🇪 🇮🇳
-> **UAE Tender & RFQ Sourcing Intelligence & Indian (Kerala) Manpower Radar**
+# AqionProcure
 
-AqionProcure is a modern procurement intelligence web application portal dedicated to UAE MEP, Fit-out, and facilities procurement teams. It indexes and aggregates live requirement postings and RFQs across UAE developer, government, and commercial portals, coupled with an overseas manpower sourcing engine targeting Indian and Kerala recruitment agencies and technician candidate pools.
+Open-source procurement workspace for teams buying in the UAE. It is not tied to one trade. A team chooses the categories it cares about, then searches sample tenders and RFQs, filters them, exports a CSV, and drafts an RFQ with a WhatsApp link.
 
----
+The records shipped in this repository are **synthetic**. Buyer names, phone numbers, emails, and budgets are placeholders so the screens can be tried without presenting invented notices as live tenders. Real portal homepages are listed separately, and the crawler does not collect from them unless you turn that on.
 
-## 🌟 Key Capabilities
+Licensed under the [MIT License](LICENSE).
 
-### 1. 📋 UAE Tenders & RFQs Feed (25+ Live Postings)
-Aggregates live procurement requests from top UAE gateways (Tejari, Etisalat e& e-Procurement, Wasl Properties, Dubai Municipality, DEWA, Dubizzle Pro Requests, Abu Dhabi ERP, DAMAC, Nakheel, YellowPages.ae) across **8 core domains & 23 specialized sub-services**:
-* **⚡ Electrical & Power**: Electrical Installation & Wiring, Distribution Board Works, Lighting Installation, Testing & Certification (PIR).
-* **💧 Plumbing & Drainage**: Water Supply Installation, Drainage & Waste Systems, Taps/Mixers/Sanitaryware, Leak Detection & Repair.
-* **❄️ Air Conditioning & Ventilation**: VRF/Split/Ducted AC Installation & Chemical Servicing, Kitchen & Extract Ventilation.
-* **🏠 Smart Home & Automation**: Whole-Home Automation (KNX/Control4), Motorised Curtains & Blinds, Automatic Garage Doors, Door & Window Sensors, House Control Sensors.
-* **🛡️ Security & Access**: SIRA-Compliant CCTV Systems, Biometric Access Control & Video Intercom.
-* **⚙️ Specialist Equipment Installation**: Imported & Therapy Equipment (HBOT, Saunas), Commercial Kitchen Equipment (Rational, Cold Rooms).
-* **🏗️ Ceilings, Finishes & Fit-Out**: Fire-Rated Gypsum Ceilings & Partitions, Industrial Epoxy Resin Flooring, Builders Work & Making Good.
-* **📄 Documentation & Support**: BIM Coordinated Shop Drawings & Submittals, Annual Preventive Maintenance Contracts (AMC), Manpower Supply Deputations.
+## What you can do
 
-**Features**:
-* **1-Click WhatsApp Bid Submission**: Pre-formatted proposal dispatch directly to the client's procurement contact.
-* **BoQ Specs & RFP Brief Viewer**: Full technical scope, material approvals (DEWA, Civil Defence, DM, SIRA), and JSON/Print export.
-* **Timeline Urgency Badges**: Countdown days, Emergency 24h callouts, and L1 bid benchmarks.
+- Browse sample tenders and RFQs across sectors.
+- Filter by category, emirate, buyer type, urgency, and tender vs RFQ.
+- Search titles, buyers, locations, and scope text.
+- Export the current view to CSV.
+- Open a notice and use the sample WhatsApp or email link.
+- Draft an RFQ from the category you picked. You type the budget. The draft can be printed, saved as JSON, or sent with WhatsApp once you enter a number.
 
----
+## Categories
 
-### 2. 👷 Manpower Data (India / Kerala Overseas Recruitment Radar)
-* **MEA / eMigrate Registered Agencies Directory**: Comprehensive directory across Kerala districts (Ernakulam, Kozhikode, Malappuram, Thiruvananthapuram, Thrissur, Kannur, Palakkad, Kollam) and Indian metro hubs.
-* **Facebook Ads & Comments Lead Miner**: Extracted candidate mobile numbers, trades, Gulf experience, passport readiness (ECNR/ECR), and expected AED salaries from social media recruitment posts.
-* **Overseas Technician Candidate Pool**: Verified profiles of electricians, plumbers, HVAC technicians, ELV specialists, and MEP supervisors.
-* **Scraper Engine Hub**: Simulated live crawler console with real-time logs and bulk CSV export.
+Edit [`src/config/taxonomy.json`](src/config/taxonomy.json). Set `"enabled": false` on a category or buyer type to hide it from the sidebar, filters, and RFQ form. Notices in a disabled category stay in the file and disappear from the app.
 
----
+Default categories:
 
-### 3. 🎨 UI / UX Pro Max Design
-* **Enterprise Left Sidebar**: Sleek navigation with real-time UAE (GST) & India (IST) clocks, instant domain filters, and live stats.
-* **Aesthetic Light Theme**: Built with Tailwind CSS, soft card shadows, high-contrast slate typography, and warm gold/amber accents.
-* **Responsive Layout**: Desktop sidebar and mobile drawer with touch-friendly controls.
+- Construction
+- MEP
+- Fit-out
+- Facilities management
+- IT & telecom
+- Healthcare & medical supplies
+- Oil & gas
+- Logistics
+- Hospitality
+- Government & semi-government services
+- General goods & services
 
----
+Buyer types (separate from categories): government, semi-government, private company, developer or main contractor, facilities operator.
 
-## 🛠️ Tech Stack
+Emirates: Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Ras Al Khaimah, Fujairah.
 
-* **Framework**: [Next.js 14 (App Router)](https://nextjs.org/)
-* **Language**: TypeScript
-* **Styling**: Tailwind CSS, PostCSS, Lucide Icons
-* **Port**: Runs on Port `3007` by default
+"Government & semi-government services" is a **category** for work that does not already sit under construction, IT, healthcare, and so on. "Government" and "semi-government" are **buyer types**.
 
----
+RFQ scope prompts live in [`src/config/rfq-templates.json`](src/config/rfq-templates.json). A category without a template uses a short generic prompt.
 
-## 🚀 Getting Started
+## Portals
 
-### 1. Clone & Install Dependencies
+[`src/config/sources.json`](src/config/sources.json) lists public UAE procurement entry points that are documented on official sites (u.ae, ministry and department sites, or the portal itself). Each row has `crawlEnabled: false`.
+
+Reasons crawling stays off:
+
+- Most of these systems need a supplier login (often UAE PASS).
+- Terms for automated collection were not confirmed.
+- Some public lists include named contacts. Those are not collected.
+
+Rows with `"url": null` are marked `[TBD]` in `notes`. They are not linked from the app. As shipped, that is Umm Al Quwain government procurement and the Dubai Police tendering platform (u.ae says Dubai Police has its own platform; a public URL was not confirmed).
+
+The optional crawler is [`scripts/live_crawler.py`](scripts/live_crawler.py). With the default config it prints the skip list and writes no notices. It never fills in sample records. If you set `crawlEnabled` to true on a source whose terms you have cleared, the script opens that source's `url` with Playwright and records the page title only. It still does not extract tenders.
+
 ```bash
-git clone https://github.com/jafernazeer/AqionProcure.git
-cd AqionProcure
+python3 scripts/live_crawler.py
+```
+
+`GET /api/scrape` and `POST /api/scrape` search the local sample index. They do not launch the crawler.
+
+## Run it
+
+```bash
 npm install
+npm run dev
 ```
 
-### 2. Run the Development Server
-```bash
-npm run dev -- -p 3007
-```
+Open [http://localhost:3007](http://localhost:3007).
 
-### 3. Build & Run Production
 ```bash
+npm test
+npm run typecheck
+npm run lint
 npm run build
-npm run start -- -p 3007
+npm run start
 ```
 
-Open [http://localhost:3007](http://localhost:3007) in your browser.
+## Stack
 
----
-
-## 📡 API Endpoints
-
-* `GET /api/scrape?target=all` - Fetches all UAE tenders, Kerala agencies, FB leads, and technicians.
-* `GET /api/scrape?target=tenders&domain=Electrical` - Filters tenders by domain or region.
-* `POST /api/scrape` - Triggers a live crawler query against UAE portals and recruitment feeds.
-
----
-
-## 📄 License
-MIT License. Created for UAE Procurement & Engineering teams.
+Next.js 14 (App Router), TypeScript, Tailwind CSS. The dev server uses port 3007.

@@ -1,0 +1,112 @@
+{
+  "categories": [
+    {
+      "id": "construction",
+      "label": "Construction",
+      "description": "Civil works, buildings, and infrastructure packages.",
+      "enabled": true
+    },
+    {
+      "id": "mep",
+      "label": "MEP",
+      "description": "Mechanical, electrical, and plumbing packages. One category among others — turn it off here if your team does not buy MEP.",
+      "enabled": true
+    },
+    {
+      "id": "fit-out",
+      "label": "Fit-out",
+      "description": "Interior fit-out and finishing packages.",
+      "enabled": true
+    },
+    {
+      "id": "facilities",
+      "label": "Facilities management",
+      "description": "Hard and soft facilities services, maintenance, and annual contracts.",
+      "enabled": true
+    },
+    {
+      "id": "it-telecom",
+      "label": "IT & telecom",
+      "description": "Hardware, software, networks, and telecom services.",
+      "enabled": true
+    },
+    {
+      "id": "healthcare",
+      "label": "Healthcare & medical supplies",
+      "description": "Clinical supplies, medical equipment, and healthcare services.",
+      "enabled": true
+    },
+    {
+      "id": "oil-gas",
+      "label": "Oil & gas",
+      "description": "Energy-sector goods and services, including HSE-controlled sites.",
+      "enabled": true
+    },
+    {
+      "id": "logistics",
+      "label": "Logistics",
+      "description": "Freight, warehousing, and transport services.",
+      "enabled": true
+    },
+    {
+      "id": "hospitality",
+      "label": "Hospitality",
+      "description": "Hotels, food service, and guest-facing operations.",
+      "enabled": true
+    },
+    {
+      "id": "government-services",
+      "label": "Government & semi-government services",
+      "description": "Services bought for public programmes that are not already covered by another category.",
+      "enabled": true
+    },
+    {
+      "id": "goods-services",
+      "label": "General goods & services",
+      "description": "Catalogues, consumables, and services that do not sit in a specialist category.",
+      "enabled": true
+    }
+  ],
+  "buyerTypes": [
+    {
+      "id": "government",
+      "label": "Government",
+      "enabled": true
+    },
+    {
+      "id": "semi-government",
+      "label": "Semi-government",
+      "enabled": true
+    },
+    {
+      "id": "private",
+      "label": "Private company",
+      "enabled": true
+    },
+    {
+      "id": "developer",
+      "label": "Developer or main contractor",
+      "enabled": true
+    },
+    {
+      "id": "facilities-operator",
+      "label": "Facilities operator",
+      "enabled": true
+    }
+  ],
+  "emirates": [
+    { "id": "abu-dhabi", "label": "Abu Dhabi" },
+    { "id": "dubai", "label": "Dubai" },
+    { "id": "sharjah", "label": "Sharjah" },
+    { "id": "ajman", "label": "Ajman" },
+    { "id": "umm-al-quwain", "label": "Umm Al Quwain" },
+    { "id": "ras-al-khaimah", "label": "Ras Al Khaimah" },
+    { "id": "fujairah", "label": "Fujairah" }
+  ],
+  "urgencies": [
+    { "id": "emergency", "label": "Emergency (24 hours)" },
+    { "id": "urgent", "label": "Urgent (3–5 days)" },
+    { "id": "standard", "label": "Standard (1–2 weeks)" },
+    { "id": "extended", "label": "Extended (about 30 days)" }
+  ]
+}
